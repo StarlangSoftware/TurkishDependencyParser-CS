@@ -11,7 +11,7 @@
 
     <ItemGroup>
       <None Include="..\README.md" Pack="true" PackagePath="\" />
-      <PackageReference Include="NlpToolkit-MorphologicalAnalysis" Version="1.0.23" />
+      <PackageReference Include="NlpToolkit-MorphologicalAnalysis" Version="1.0.28" />
     </ItemGroup>
 
     <ItemGroup>
