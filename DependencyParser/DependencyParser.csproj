@@ -3,11 +3,14 @@
     <PropertyGroup>
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageId>NlpToolkit-DependencyParser</PackageId>
-        <PackageVersion>1.0.20</PackageVersion>
-        <TargetFramework>net8.0</TargetFramework>
+        <PackageVersion>1.0.21</PackageVersion>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
 
     <ItemGroup>
+      <None Include="..\README.md" Pack="true" PackagePath="\" />
       <PackageReference Include="NlpToolkit-MorphologicalAnalysis" Version="1.0.23" />
     </ItemGroup>
 
